@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<title>ट्रैक्टर गेट गेम</title>
+
+<style>
+body {
+    background-color: #e3f2fd;
+    text-align: center;
+    font-family: Arial;
+}
+h1 {
+    color: green;
+}
+button {
+    font-size: 22px;
+    padding: 12px 25px;
+    background-color: orange;
+    border: none;
+    border-radius: 10px;
+}
+</style>
+
+</head>
+<body>
+
+<h1>🚜 ट्रैक्टर गेट गेम</h1>
+<p>बटन दबाओ और स्कोर बढ़ाओ</p>
+
+<h2 id="score">स्कोर: 0</h2>
+
+<button onclick="scoreBadhao()">टैप करो</button>
+
+<script>
+let score = 0;
+
+function scoreBadhao() {
+    score = score + 1;
+    document.getElementById("score").innerText = "स्कोर: " + score;
+}
+</script>
+
+</body>
+</html>
